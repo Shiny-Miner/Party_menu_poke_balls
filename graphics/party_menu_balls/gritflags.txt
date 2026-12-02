@@ -1,0 +1,1 @@
+-gt -gB4 -gzl -pn16 -pzl -m! -fts -fh!
